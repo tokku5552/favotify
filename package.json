@@ -44,6 +44,7 @@
     "@grpc/grpc-js": "^1.9.16",
     "postcss": "^8.5.18",
     "protobufjs": "^7.2.4",
-    "sharp": "^0.35.0"
+    "sharp": "^0.35.0",
+    "undici": "^6.29.1"
   }
 }
